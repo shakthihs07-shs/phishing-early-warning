@@ -1,0 +1,31 @@
+{
+ "about": "joined: the name may appear inside a longer word. Short or everyday names (joined false) count only as a separate word next to a bait word.",
+ "brands": [
+  {"name": "sparkasse", "joined": true, "official": ["sparkasse.de", "sparkasse.at"]},
+  {"name": "volksbank", "joined": true, "official": ["volksbank.de", "volksbank.at", "vr.de"]},
+  {"name": "raiffeisen", "joined": true, "official": ["raiffeisen.de", "raiffeisen.at", "raiffeisen.ch", "raiffeisen.com"]},
+  {"name": "commerzbank", "joined": true, "official": ["commerzbank.de", "commerzbank.com"]},
+  {"name": "deutschebank", "joined": true, "official": ["deutsche-bank.de", "db.com", "deutschebank.com"]},
+  {"name": "postbank", "joined": true, "official": ["postbank.de"]},
+  {"name": "comdirect", "joined": true, "official": ["comdirect.de"]},
+  {"name": "consorsbank", "joined": true, "official": ["consorsbank.de"]},
+  {"name": "targobank", "joined": true, "official": ["targobank.de"]},
+  {"name": "hypovereinsbank", "joined": true, "official": ["hypovereinsbank.de"]},
+  {"name": "norisbank", "joined": true, "official": ["norisbank.de"]},
+  {"name": "santander", "joined": true, "official": ["santander.de", "santander.com", "santander.co.uk", "santander.pl", "santander.com.br", "santander.com.mx", "santander.pt", "santander.cl", "santanderbank.com", "santanderconsumer.com"]},
+  {"name": "ingdiba", "joined": true, "official": ["ing.de", "ing-diba.de"]},
+  {"name": "traderepublic", "joined": true, "official": ["traderepublic.com"]},
+  {"name": "paypal", "joined": true, "official": ["paypal.com", "paypal.de", "paypal.me", "paypalobjects.com", "paypal-corp.com"]},
+  {"name": "klarna", "joined": true, "official": ["klarna.com", "klarna.de", "klarna.net"]},
+  {"name": "deutschepost", "joined": true, "official": ["deutschepost.de", "deutschepost.com", "dpdhl.com"]},
+  {"name": "dhl", "joined": false, "official": ["dhl.de", "dhl.com", "dpdhl.com"]},
+  {"name": "dpd", "joined": false, "official": ["dpd.com", "dpd.de", "dpd.co.uk"]},
+  {"name": "gls", "joined": false, "official": ["gls-pakete.de", "gls-group.eu", "gls-group.com", "gls.de"]},
+  {"name": "ups", "joined": false, "official": ["ups.com"]},
+  {"name": "hermes", "joined": false, "official": ["myhermes.de", "hermesworld.com", "hermes.com"]},
+  {"name": "dkb", "joined": false, "official": ["dkb.de"]},
+  {"name": "n26", "joined": false, "official": ["n26.com"]},
+  {"name": "elster", "joined": false, "official": ["elster.de"]}
+ ],
+ "bait": ["login", "logon", "signin", "anmelden", "anmeldung", "einloggen", "kunde", "kunden", "kundenservice", "sicher", "sicherheit", "secure", "security", "verify", "verification", "verifizierung", "verifizieren", "bestaetigen", "bestaetigung", "confirm", "konto", "account", "tan", "pushtan", "phototan", "securego", "update", "aktualisierung", "aktualisieren", "freigabe", "sperrung", "gesperrt", "entsperren", "banking", "paket", "pakete", "sendung", "sendungsverfolgung", "zustellung", "lieferung", "tracking", "track", "parcel", "package", "delivery", "zoll", "gebuehr", "customs", "refund", "erstattung", "steuer", "identitaet", "legitimation", "reaktivierung"]
+}
