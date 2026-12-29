@@ -2,7 +2,7 @@
 
 **Before a phishing site can show a padlock, it needs a certificate, and most certificates are listed in public logs within moments. How much warning does that give?**
 
-I read three days of a public certificate log (71 million entries, 26 to 29 December 2026) and compared it with the times at which Poland's national CERT put domains on its phishing warning list. Only names were read. No suspicious website was ever visited.
+This project shows how early a phishing site gives itself away. It compares three days of a public certificate log (71 million entries, 26 to 29 December 2026) with the times at which Poland's national CERT put domains on its phishing warning list. Only names were read. No suspicious website was ever visited.
 
 ## Result 1: the warning is there, but it is short
 
