@@ -21,7 +21,7 @@ Where a certificate was found, the median warning was **2.9 hours**.
 
 ## Result 2: looking for bank names finds almost nothing
 
-My first idea was the usual one: search for names that imitate banks and parcel services. On Poland's 2026 list it gave a strong match for **2 of 129,521** names. My brand list is mostly German, so this is not a fair test for Poland, but it was also weak on an international list (21 of 146,978). Most names on these lists follow a campaign pattern (`word1-word67.cfd`) or are invented shop names.
+The first idea was the usual one: search for names that imitate banks and parcel services. On Poland's 2026 list it gave a strong match for **2 of 129,521** names. The brand list is mostly German, so this is not a fair test for Poland, but it was also weak on an international list (21 of 146,978). Most names on these lists follow a campaign pattern (`word1-word67.cfd`) or are invented shop names.
 
 ## Result 3: a model helps a little, and is not good enough for a public alarm
 
@@ -33,9 +33,9 @@ The model learned from names reported before the test period. It then ranked 7.1
 | 500 | 13 of 82 (16%) | 3% |
 | 2,500 | 20 of 82 (24%) | 1% |
 
-An unconfirmed alarm can be phishing that nobody has reported yet, or an innocent small shop. I cannot tell them apart by name, so **the alarms are not published**.
+An unconfirmed alarm can be phishing that nobody has reported yet, or an innocent small shop. A name alone does not tell them apart, so **the alarms are not published**.
 
-## What I take from it
+## Takeaways
 
 Certificate logs are an early signal, not a verdict. A name alone is too little. A useful service would add a second signal, such as the age of the domain or many similar names appearing at once.
 
@@ -43,8 +43,8 @@ Certificate logs are an early signal, not a verdict. A name alone is too little.
 
 - One country's list, three days between Christmas and New Year, one family of logs. Domains missing from this log may still have had a certificate elsewhere.
 - The certificate shows when a site was being prepared, not when the first victim was reached.
-- CERT Polska may itself use certificate logs to find sites. I found no public statement either way. If it does, part of the short warning time comes from that.
-- I corrected two false alarms of the name rules (insurance companies, a bank's foreign addresses) after seeing them in the test list. The numbers in result 2 are from before that change.
+- CERT Polska may itself use certificate logs to find sites. No public statement was found either way. If it does, part of the short warning time comes from that.
+- Two false alarms of the name rules (insurance companies, a bank's foreign addresses) were corrected after they showed up in the test list. The numbers in result 2 are from before that change.
 - Using certificate logs against phishing is not new: see [Scheitle et al. 2018](https://arxiv.org/abs/1809.08325), [Bijmans et al. 2021](https://www.usenix.org/system/files/sec21-bijmans.pdf) and [Drichel et al. 2021](https://arxiv.org/abs/2106.12343).
 
 ## How it works
